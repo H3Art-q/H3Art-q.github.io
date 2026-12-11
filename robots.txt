@@ -1,0 +1,3 @@
+User-agent: *
+
+Sitemap: https://h3art.cn/sitemap.xml
